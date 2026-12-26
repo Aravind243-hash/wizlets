@@ -21,7 +21,7 @@ If the tests pass and tiles start appearing, you're ready.
 1. Find an [open issue](https://github.com/SathvikaSingoti/wizlets/issues) with no one assigned. If it's your first time here, start with one labelled `Easy`.
 2. Comment that you'd like it, and say in a line how you'd go about it. Wait until I assign you before you start, so two people don't do the same work.
 3. Take one issue at a time. Once your pull request is merged, pick the next one.
-4. If there's no pull request or update after **five days**, I'll open the issue up for someone else. No hard feelings, and you can always ask for it back. If you need more time, just say so in the issue.
+4. If there's no pull request or update after **three days**, I'll open the issue up for someone else. No hard feelings, and you can always ask for it back. If you need more time, just say so in the issue. (Assigned before Dec 28? You still have five.)
 5. Got your own idea? Open an issue first so we can agree on it before you build it.
 
 Stuck, or not sure what an issue means? Ask in the issue itself, or in [Discussions](https://github.com/SathvikaSingoti/wizlets/discussions).
