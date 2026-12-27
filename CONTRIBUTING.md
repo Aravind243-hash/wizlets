@@ -103,6 +103,8 @@ pytest
 
 I usually reply within two days. If it's been three and you haven't heard from me, ping me in the pull request.
 
+Give your pull request a title that says what it does, like "Add a prime number demo" or "Fix the QR code on small screens". It becomes the commit message when I merge.
+
 I'll leave comments on specific lines. Push your fixes to the same branch and the pull request updates by itself, so there's no need to open a new one. Most pull requests take a round or two, and that's normal. When it's ready, I squash-merge it, so your commits can be as messy as you like.
 
 ## Using AI tools
