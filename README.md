@@ -111,6 +111,8 @@ average_roll.local(1)  # run it on your laptop, to check it first
 
 Adding a demo takes one file, and you don't need a phone to test it. Start with [CONTRIBUTING.md](CONTRIBUTING.md), pick an [`Easy` issue](https://github.com/SathvikaSingoti/wizlets/issues?q=is%3Aissue+is%3Aopen+label%3AEasy+no%3Aassignee), and ask anything in [Discussions](https://github.com/SathvikaSingoti/wizlets/discussions).
 
+The [roadmap](ROADMAP.md) shows what's coming next.
+
 ## Credits
 
 The idea of sharing work through a browser link comes from [Pando](https://arxiv.org/abs/1803.08426), a research project that does it for JavaScript. The fonts are [Grenze Gotisch](https://github.com/Omnibus-Type/Grenze-Gotisch) and [Bricolage Grotesque](https://github.com/ateliertriay/bricolage).
