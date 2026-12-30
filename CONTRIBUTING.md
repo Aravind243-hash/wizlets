@@ -119,6 +119,8 @@ I'll leave comments on specific lines. Push your fixes to the same branch and th
 
 That's fine. Read and run everything you send, and be ready to explain it in review. Pull requests that clearly weren't read or tested get closed, and you're welcome to try again.
 
+Write your own comments and replies, and run the tests on your own machine. Don't let a tool open pull requests or answer reviews for you. If that happens, I'll close the pull request.
+
 ## Be kind
 
 Everyone here follows the [code of conduct](CODE_OF_CONDUCT.md).
