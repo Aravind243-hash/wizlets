@@ -37,6 +37,14 @@ function show(mood, status, note = "") {
   find("note").textContent = note;
 }
 
+// Issue #49: When the wizard is clicked (event listener) , and the mood of the wizard is awake, we add the animation. the animation class is removed  when it ends.
+wizard.addEventListener("click", () => {
+  const mood = wizard.dataset.mood;
+  if (mood === "awake" )  wizard.classList.add("tapped");
+});
+wizard.addEventListener("animationend", () => wizard.classList.remove("tapped"));
+
+
 function send(message) {
   if (socket.readyState === WebSocket.OPEN) socket.send(JSON.stringify(message));
 }
@@ -91,6 +99,8 @@ const onMessage = {
     worker.postMessage(message);
   },
   piece(message) {
+    //Issue #49 : Wizard animation is stopped when a piece is cast. The animation class is removed when the animation ends.
+  wizard.classList.remove("tapped");
     worker.postMessage(message);
     // Stay happy for a beat before looking busy again, so progress is visible.
     setTimeout(() => {
